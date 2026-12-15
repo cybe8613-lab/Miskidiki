@@ -1,0 +1,33 @@
+name: Miskidiki
+main: ru.miskidiki.Miskidiki
+version: '${project.version}'
+api-version: '1.21'
+authors: [lowskill_ww]
+description: Кастомная валюта Мискидики
+softdepend: [PlaceholderAPI]
+commands:
+  mis:
+    description: Команды валюты Мискидики
+    aliases: [miskidiki, misk]
+    usage: /<command> help
+permissions:
+  miskidiki.look:
+    default: true
+  miskidiki.look.others:
+    default: true
+  miskidiki.pay:
+    default: true
+  miskidiki.top:
+    default: true
+  miskidiki.give:
+    default: op
+  miskidiki.giveall:
+    default: op
+  miskidiki.take:
+    default: op
+  miskidiki.set:
+    default: op
+  miskidiki.reset:
+    default: op
+  miskidiki.reload:
+    default: op
