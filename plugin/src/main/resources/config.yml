@@ -1,0 +1,51 @@
+# ===== Miskidiki =====
+currency:
+  name: "Мискидики"
+  symbol: "❖"
+  starting-balance: 0
+  notify-target: true      # писать игроку, когда ему выдали/забрали/установили
+
+top:
+  per-page: 10
+
+messages:
+  prefix: "&d&lMis &8» &r"
+  no-permission: "&cУ вас нет прав."
+  player-only: "&cЭта команда только для игроков."
+  player-not-found: "&cИгрок &f{player}&c не найден."
+  invalid-amount: "&cНеверное число: &f{amount}"
+  unknown-command: "&cНеизвестная команда. &7/mis help"
+  usage: "&cИспользуй: &f{usage}"
+  look-self: "&7Ваш баланс: &d{balance} {symbol}"
+  look-other: "&7Баланс &f{player}&7: &d{balance} {symbol}"
+  give-sender: "&aВы выдали &f{player} &d{amount} {symbol}&a. Баланс: &d{balance} {symbol}"
+  give-target: "&aВам выдали &d{amount} {symbol}&a. Баланс: &d{balance} {symbol}"
+  take-sender: "&aВы забрали у &f{player} &d{amount} {symbol}&a. Баланс: &d{balance} {symbol}"
+  take-target: "&cУ вас забрали &d{amount} {symbol}&c. Баланс: &d{balance} {symbol}"
+  take-insufficient: "&cУ &f{player}&c недостаточно {currency} (есть &d{balance} {symbol}&c)."
+  set-sender: "&aБаланс &f{player}&a установлен: &d{balance} {symbol}"
+  set-target: "&7Ваш баланс установлен: &d{balance} {symbol}"
+  reset-sender: "&aБаланс &f{player}&a обнулён."
+  reset-target: "&cВаш баланс обнулён."
+  giveall-sender: "&aВы выдали всем онлайн-игрокам ({count}) по &d{amount} {symbol}&a."
+  giveall-target: "&aВам выдали &d{amount} {symbol}&a. Баланс: &d{balance} {symbol}"
+  pay-self: "&cНельзя отправить {currency} самому себе."
+  pay-insufficient: "&cНедостаточно {currency}. Ваш баланс: &d{balance} {symbol}"
+  pay-sender: "&aВы отправили &f{player} &d{amount} {symbol}&a. Баланс: &d{balance} {symbol}"
+  pay-target: "&aИгрок &f{player}&a отправил вам &d{amount} {symbol}&a. Баланс: &d{balance} {symbol}"
+  top-header: "&8&m   &r &d&lТоп {currency} &7(стр. {page}/{pages}) &8&m   "
+  top-line: "&d{pos}. &f{player} &8- &d{balance} {symbol}"
+  top-empty: "&7Пока никого нет в топе."
+  reloaded: "&aКонфиг Miskidiki перезагружен."
+  help-header: "&8&m   &r &d&lMiskidiki &8&m   "
+  help:
+    - "&d/mis look [ник] &7- баланс"
+    - "&d/mis pay <ник> <сумма> &7- отправить игроку"
+    - "&d/mis top [стр] &7- топ богачей"
+    - "&d/mis give|add <ник> <сумма> &7- выдать"
+    - "&d/mis take <ник> <сумма> &7- забрать"
+    - "&d/mis set <ник> <сумма> &7- установить"
+    - "&d/mis reset <ник> &7- обнулить"
+    - "&d/mis giveall <сумма> &7- выдать всем онлайн"
+    - "&d/mis reload &7- перезагрузить конфиг"
+    
